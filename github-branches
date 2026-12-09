@@ -1,0 +1,18 @@
+$ git branch -a
+* main
+  bug-fix-typo
+  remotes/origin/HEAD -> origin/main
+  remotes/origin/bug-fix-typo
+  remotes/origin/main
+
+$ git status
+On branch main
+Your branch is up to date with 'origin/main'.
+nothing to commit, working tree clean
+
+$ git branch -vv
+* main                9c8d7e2 [origin/main] Merge bug-fix-typo
+  bug-fix-typo        9c8d7e2 [origin/bug-fix-typo] Fix typo in README
+
+File saved as: github-branches
+File link: https://github.com/madhushalini403/mcino-Introduction-to-Git-and-GitHub/blob/main/github-branches
