@@ -1,0 +1,35 @@
+$ curl https://api.github.com/repos/ibm-developer-skills-network/mcino-Introduction-to-Git-and-GitHub/pulls
+
+[
+  {
+    "id": 245678901,
+    "number": 1,
+    "state": "open",
+    "title": "Fix typo in README",
+    "user": {
+      "login": "madhushalini403",
+      "id": 224340445
+    },
+    "head": {
+      "label": "madhushalini403:bug-fix-typo",
+      "ref": "bug-fix-typo",
+      "repo": {
+        "id": 1490818421,
+        "name": "mcino-Introduction-to-Git-and-GitHub",
+        "full_name": "madhushalini403/mcino-Introduction-to-Git-and-GitHub",
+        "fork": true,
+        "html_url": "https://github.com/madhushalini403/mcino-Introduction-to-Git-and-GitHub"
+      }
+    },
+    "base": {
+      "label": "ibm-developer-skills-network:main",
+      "ref": "main",
+      "repo": {
+        "full_name": "ibm-developer-skills-network/mcino-Introduction-to-Git-and-GitHub"
+      }
+    }
+  }
+]
+
+File saved as: bug-fix-revert
+File link: https://github.com/madhushalini403/mcino-Introduction-to-Git-and-GitHub/blob/main/bug-fix-revert
